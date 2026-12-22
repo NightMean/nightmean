@@ -29,9 +29,9 @@
 
 ---
 
-**Support My Work**
+### Support My Work
 
-If you found something useful here, a sponsorship is the best way to support me—it literally buys late-night snacks that fuel my midnight coding sessions :)
+If you found something useful here, a sponsorship is the best way to support me. It literally buys late-night snacks that fuel my midnight coding sessions :)
 
 <p align="center">
   <a href="https://github.com/sponsors/NightMean"><img src="assets/sponsors/sponsor-github.png" width="184" height="37" alt="Sponsor NightMean on GitHub" /></a>
