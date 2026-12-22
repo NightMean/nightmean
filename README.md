@@ -29,11 +29,11 @@
 
 ---
 
-### 💖 Support My Work
+**Support My Work**
 
-> If you found something useful here, a sponsorship is the best way to support me—**it literally buys late-night snacks that fuel my midnight coding sessions :)**
+If you found something useful here, a sponsorship is the best way to support me—it literally buys late-night snacks that fuel my midnight coding sessions :)
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/sponsors/NightMean"><img src="assets/sponsors/sponsor-github.png" width="184" height="37" alt="Sponsor NightMean on GitHub" /></a>
   <a href="https://www.buymeacoffee.com/nightmean"><img src="assets/sponsors/sponsor-buy-me-a-coffee.png" width="132" height="37" alt="Buy me a coffee" /></a>
   <a href="https://ko-fi.com/nightmean"><img src="assets/sponsors/sponsor-ko-fi.png" width="171" height="37" alt="Support me on Ko-fi" /></a>
