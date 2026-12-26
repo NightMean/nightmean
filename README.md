@@ -1,18 +1,27 @@
-<h1 align="left">Hi there, I'm NightMean 👋</h1>
-<h3 align="left">Passionate IT enthusiast & late-night coder</h3>
-
-<p align="left">
-  I love solving problems, automating tedious tasks, and exploring new technologies. Whenever I hit a roadblock, I try to build a tool for it. I quickly realized that if I needed these solutions, other developers and IT folks probably did too, so I share them here!
+<p align="center">
+  <img src="assets/workbench.gif" width="744" alt="A late-night workbench with three monitors, coffee and an oscilloscope beside a rainy window.">
 </p>
 
----
+<div align="center">
+<table>
+<tr>
+<td width="546" align="left" valign="top">
+  <h3>A collection of planned and unplanned experi&shy;ments.</h3>
+  <p>I enjoy figuring out how things work and making them work the way I want. Most of my projects start with a small incon&shy;venience, a bit of curiosity, or something I simply wanted to try, and somehow end up a <em>little</em> over&shy;engineered.</p>
+</td>
+<td width="196" align="left" valign="top">
 
-### About Me
+<strong>Checklist</strong>
 
--  I’m currently building tools ranging from **Android apps** to **Python automation** and **browser scripts**.
--  Deeply passionate about **AI**, exploring new models, and integrating AI to solve everyday problems.
--  Always learning and experimenting with new tech stacks to optimize workflows.
--  Fun fact: Almost everything here was built during late-night coding sessions.
+- [x] Make it work
+- [x] Add one more feature
+- [x] Over&shy;engineer it
+- [ ] Go to bed
+
+</td>
+</tr>
+</table>
+</div>
 
 ---
 
@@ -29,9 +38,7 @@
 
 ---
 
-### Support My Work
-
-If you found something useful here, a sponsorship is the best way to support me. It literally buys late-night snacks that fuel my midnight coding sessions :)
+<p align="center">If something I’ve built saved you some time, you can buy me a late-night snack.</p>
 
 <p align="center">
   <a href="https://github.com/sponsors/NightMean"><img src="assets/sponsors/sponsor-github.png" width="184" height="37" alt="Sponsor NightMean on GitHub" /></a>
