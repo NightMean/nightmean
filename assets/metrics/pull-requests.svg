@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="82" viewBox="0 0 336 82">
+<title>Pull requests</title>
+<style>
+text { font: 14px "Segoe UI",sans-serif; fill: #3d444d }
+.strong,.heading { font-weight: 600; fill: #1f2328 }
+.heading { font-size: 16px; fill: #0969da }
+.small { font-size: 13px }
+path { stroke: #0969da; fill: none; stroke-width: 1.35; stroke-linejoin: round; stroke-linecap: round }
+@media (prefers-color-scheme: dark) {
+  text { fill: #c9d1d9 }
+  .strong { fill: #e6edf3 }
+  .heading { fill: #67b1ff }
+  path { stroke: #67b1ff }
+}
+</style>
+<text x="1" y="21" class="heading" text-anchor="start">Pull requests</text>
+<clipPath id="bar"><rect y="38" width="336" height="9" rx="4.5"/></clipPath><g clip-path="url(#bar)"><rect x="0.00" y="38" width="65.33" height="9" fill="#3fb950"/><rect x="65.33" y="38" width="84.00" height="9" fill="#bc8cff"/><rect x="149.33" y="38" width="186.67" height="9" fill="#f85149"/></g>
+<circle cx="6" cy="68" r="4.5" fill="#3fb950"/>
+<text x="17" y="73" class="small" text-anchor="start">7 open</text>
+<circle cx="111" cy="68" r="4.5" fill="#bc8cff"/>
+<text x="122" y="73" class="small" text-anchor="start">9 merged</text>
+<circle cx="229" cy="68" r="4.5" fill="#f85149"/>
+<text x="240" y="73" class="small" text-anchor="start">20 closed</text>
+</svg>

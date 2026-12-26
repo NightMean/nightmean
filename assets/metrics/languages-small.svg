@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="226" viewBox="0 0 180 226">
+<title>Languages</title>
+<style>
+text { font: 14px "Segoe UI",sans-serif; fill: #3d444d }
+.strong,.heading { font-weight: 600; fill: #1f2328 }
+.heading { font-size: 16px; fill: #0969da }
+.small { font-size: 13px }
+path { stroke: #0969da; fill: none; stroke-width: 1.35; stroke-linejoin: round; stroke-linecap: round }
+@media (prefers-color-scheme: dark) {
+  text { fill: #c9d1d9 }
+  .strong { fill: #e6edf3 }
+  .heading { fill: #67b1ff }
+  path { stroke: #67b1ff }
+}
+</style>
+<text x="1" y="21" class="heading" text-anchor="start">Languages</text>
+<clipPath id="bar"><rect y="38" width="180" height="9" rx="4.5"/></clipPath><g clip-path="url(#bar)"><rect x="0.00" y="38" width="122.93" height="9" fill="#A97BFF"/><rect x="122.93" y="38" width="25.77" height="9" fill="#f1e05a"/><rect x="148.70" y="38" width="15.19" height="9" fill="#3572A5"/><rect x="163.88" y="38" width="7.33" height="9" fill="#dea584"/><rect x="171.22" y="38" width="5.17" height="9" fill="#3178c6"/><rect x="176.39" y="38" width="3.61" height="9" fill="#8b949e"/></g>
+<circle cx="6" cy="71.5" r="4.5" fill="#A97BFF"/>
+<text x="17" y="76" class="small strong" text-anchor="start">Kotlin</text>
+<text x="178" y="76" class="small" text-anchor="end">68.3%</text>
+<circle cx="6" cy="98.5" r="4.5" fill="#f1e05a"/>
+<text x="17" y="103" class="small strong" text-anchor="start">JavaScript</text>
+<text x="178" y="103" class="small" text-anchor="end">14.3%</text>
+<circle cx="6" cy="125.5" r="4.5" fill="#3572A5"/>
+<text x="17" y="130" class="small strong" text-anchor="start">Python</text>
+<text x="178" y="130" class="small" text-anchor="end">8.4%</text>
+<circle cx="6" cy="152.5" r="4.5" fill="#dea584"/>
+<text x="17" y="157" class="small strong" text-anchor="start">Rust</text>
+<text x="178" y="157" class="small" text-anchor="end">4.1%</text>
+<circle cx="6" cy="179.5" r="4.5" fill="#3178c6"/>
+<text x="17" y="184" class="small strong" text-anchor="start">TypeScript</text>
+<text x="178" y="184" class="small" text-anchor="end">2.9%</text>
+<circle cx="6" cy="206.5" r="4.5" fill="#8b949e"/>
+<text x="17" y="211" class="small strong" text-anchor="start">Other</text>
+<text x="178" y="211" class="small" text-anchor="end">2.0%</text>
+</svg>

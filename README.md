@@ -1,37 +1,52 @@
-<h1 align="left">Hi there, I'm NightMean 👋</h1>
-<h3 align="left">Passionate IT enthusiast & late-night coder</h3>
-
-<p align="left">
-  I love solving problems, automating tedious tasks, and exploring new technologies. Whenever I hit a roadblock, I try to build a tool for it. I quickly realized that if I needed these solutions, other developers and IT folks probably did too, so I share them here!
-</p>
-
----
-
-### About Me
-
--  I’m currently building tools ranging from **Android apps** to **Python automation** and **browser scripts**.
--  Deeply passionate about **AI**, exploring new models, and integrating AI to solve everyday problems.
--  Always learning and experimenting with new tech stacks to optimize workflows.
--  Fun fact: Almost everything here was built during late-night coding sessions.
-
----
-
-### 📊 GitHub Stats
-
 <p align="center">
-  <a href="https://github.com/NightMean">
-    <img src="https://github-readme-stats.vercel.app/api?username=NightMean&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="NightMean's GitHub Stats" width="48%">
-  </a>
-  <a href="https://github.com/NightMean">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NightMean&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" width="48%">
-  </a>
+  <img src="assets/banner.gif" width="744" alt="A late-night workbench with three monitors, coffee and an oscilloscope beside a rainy window.">
 </p>
+
+<div align="center">
+<table>
+<tr>
+<td width="546" align="left" valign="top">
+  <h3>A collection of planned and unplanned experi&shy;ments.</h3>
+  <p>I enjoy figuring out how things work and making them work the way I want. Most of my projects start with a small incon&shy;venience, a bit of curiosity, or something I simply wanted to try, and somehow end up a <em>little</em> over&shy;engineered.</p>
+</td>
+<td width="196" align="left" valign="top">
+
+<strong>Checklist</strong>
+
+- [x] Make it work
+- [x] Add one more feature
+- [x] Over&shy;engineer it
+- [ ] Go to bed
+
+</td>
+</tr>
+<tr>
+<td align="left" valign="top">
+  <picture>
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1000px)" srcset="assets/metrics/languages-small.svg">
+    <img src="assets/metrics/languages.svg" width="518" alt="Languages by code size in public repositories, excluding forks and CSS">
+  </picture>
+</td>
+<td align="left" valign="top">
+  <picture>
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 1000px)" srcset="assets/metrics/stats-small.svg">
+    <img src="assets/metrics/stats.svg" width="168" alt="GitHub Stats for public repositories, excluding forks">
+  </picture>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+  <img src="assets/metrics/issues.svg" width="336" alt="Open and closed issues">
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/metrics/pull-requests.svg" width="336" alt="Open, merged and closed pull requests">
+</td>
+</tr>
+</table>
+</div>
 
 ---
 
-### Support My Work
-
-If you found something useful here, a sponsorship is the best way to support me. It literally buys late-night snacks that fuel my midnight coding sessions :)
+<p align="center">If something I’ve built saved you some time, you can buy me a late-night snack.</p>
 
 <p align="center">
   <a href="https://github.com/sponsors/NightMean"><img src="assets/sponsors/sponsor-github.png" width="184" height="37" alt="Sponsor NightMean on GitHub" /></a>
