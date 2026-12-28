@@ -14,9 +14,9 @@ path { stroke: #0969da; fill: none; stroke-width: 1.35; stroke-linejoin: round; 
 }
 </style>
 <text x="1" y="21" class="heading" text-anchor="start">Issues</text>
-<clipPath id="bar"><rect y="38" width="336" height="9" rx="4.5"/></clipPath><g clip-path="url(#bar)"><rect x="0.00" y="38" width="74.67" height="9" fill="#3fb950"/><rect x="74.67" y="38" width="261.33" height="9" fill="#bc8cff"/></g>
+<clipPath id="bar"><rect y="38" width="336" height="9" rx="4.5"/></clipPath><g clip-path="url(#bar)"><rect x="0.00" y="38" width="65.33" height="9" fill="#3fb950"/><rect x="65.33" y="38" width="270.67" height="9" fill="#bc8cff"/></g>
 <circle cx="6" cy="68" r="4.5" fill="#3fb950"/>
-<text x="17" y="73" class="small" text-anchor="start">8 open</text>
+<text x="17" y="73" class="small" text-anchor="start">7 open</text>
 <circle cx="111" cy="68" r="4.5" fill="#bc8cff"/>
-<text x="122" y="73" class="small" text-anchor="start">28 closed</text>
+<text x="122" y="73" class="small" text-anchor="start">29 closed</text>
 </svg>
