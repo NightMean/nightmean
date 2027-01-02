@@ -14,22 +14,22 @@ path { stroke: #0969da; fill: none; stroke-width: 1.35; stroke-linejoin: round; 
 }
 </style>
 <text x="1" y="21" class="heading" text-anchor="start">Languages</text>
-<clipPath id="bar"><rect y="38" width="518" height="9" rx="4.5"/></clipPath><g clip-path="url(#bar)"><rect x="0.00" y="38" width="359.62" height="9" fill="#A97BFF"/><rect x="359.62" y="38" width="59.90" height="9" fill="#f1e05a"/><rect x="419.51" y="38" width="39.61" height="9" fill="#3572A5"/><rect x="459.13" y="38" width="25.62" height="9" fill="#dea584"/><rect x="484.75" y="38" width="23.78" height="9" fill="#3178c6"/><rect x="508.54" y="38" width="9.46" height="9" fill="#8b949e"/></g>
+<clipPath id="bar"><rect y="38" width="518" height="9" rx="4.5"/></clipPath><g clip-path="url(#bar)"><rect x="0.00" y="38" width="356.25" height="9" fill="#A97BFF"/><rect x="356.25" y="38" width="59.06" height="9" fill="#f1e05a"/><rect x="415.31" y="38" width="38.87" height="9" fill="#3572A5"/><rect x="454.18" y="38" width="31.00" height="9" fill="#dea584"/><rect x="485.18" y="38" width="23.53" height="9" fill="#3178c6"/><rect x="508.71" y="38" width="9.29" height="9" fill="#8b949e"/></g>
 <circle cx="6" cy="71.5" r="4.5" fill="#A97BFF"/>
 <text x="17" y="76" class="small strong" text-anchor="start">Kotlin</text>
-<text x="246" y="76" class="small" text-anchor="end">69.4%</text>
+<text x="246" y="76" class="small" text-anchor="end">68.8%</text>
 <circle cx="276" cy="71.5" r="4.5" fill="#f1e05a"/>
 <text x="287" y="76" class="small strong" text-anchor="start">JavaScript</text>
-<text x="516" y="76" class="small" text-anchor="end">11.6%</text>
+<text x="516" y="76" class="small" text-anchor="end">11.4%</text>
 <circle cx="6" cy="104.5" r="4.5" fill="#3572A5"/>
 <text x="17" y="109" class="small strong" text-anchor="start">Python</text>
-<text x="246" y="109" class="small" text-anchor="end">7.6%</text>
+<text x="246" y="109" class="small" text-anchor="end">7.5%</text>
 <circle cx="276" cy="104.5" r="4.5" fill="#dea584"/>
 <text x="287" y="109" class="small strong" text-anchor="start">Rust</text>
-<text x="516" y="109" class="small" text-anchor="end">4.9%</text>
+<text x="516" y="109" class="small" text-anchor="end">6.0%</text>
 <circle cx="6" cy="137.5" r="4.5" fill="#3178c6"/>
 <text x="17" y="142" class="small strong" text-anchor="start">TypeScript</text>
-<text x="246" y="142" class="small" text-anchor="end">4.6%</text>
+<text x="246" y="142" class="small" text-anchor="end">4.5%</text>
 <circle cx="276" cy="137.5" r="4.5" fill="#8b949e"/>
 <text x="287" y="142" class="small strong" text-anchor="start">Other</text>
 <text x="516" y="142" class="small" text-anchor="end">1.8%</text>
